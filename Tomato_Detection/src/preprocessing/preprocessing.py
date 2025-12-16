@@ -307,13 +307,6 @@ class TomatoDataPreprocessor:
         return normalized_data
     
     def save_data(self, data, base_filename="preprocessed_data"):
-        """
-        Save data to both CSV and pickle files
-        
-        Args:
-            data: List of dictionaries with processed data
-            base_filename: Base name for output files
-        """
         # Create DataFrame
         df_data = []
         for item in data:
@@ -357,7 +350,7 @@ class TomatoDataPreprocessor:
 if __name__ == "__main__":
     dataset_path = "../../dataSet"      
 
-    split_choice = 'train'  
+    split_choice = 'val'  # Options: 'train', 'val', 'test'
     
     preprocessor = TomatoDataPreprocessor(dataset_path, bins=32, target_size=(64, 64))
 
@@ -369,7 +362,7 @@ if __name__ == "__main__":
         # Pass image paths for real augmentation
         images_path = os.path.join(dataset_path, split_choice, 'images')
         labels_path = os.path.join(dataset_path, split_choice, 'labels')
-        processed_data = preprocessor.balance_dataset(processed_data, split_choice, images_path, labels_path)
+        processed_data = preprocessor.balance_dataset(processed_data, images_path, labels_path)
     
     # Normalize data
     if processed_data:

@@ -1,7 +1,7 @@
 Tomato_Detection/dataSet/*
 
-Tomato_Detection/src/preprocessing/preprocessed_data_*.csv
-Tomato_Detection/src/preprocessing/preprocessed_data_*.pkl
+Tomato_Detection/src/preprocessing/*.csv
+Tomato_Detection/src/preprocessing/*.pkl
 
 __pycache__/
 *.py[cod]

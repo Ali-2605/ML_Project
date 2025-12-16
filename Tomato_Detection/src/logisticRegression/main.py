@@ -148,7 +148,7 @@ class ModelVisualization:
 
 
 def main():
-    TRAIN_NEW_MODEL = False
+    TRAIN_NEW_MODEL = False 
     MODEL_PATH = "model_v5.pkl"
     EVALUATE_SPLIT = "test"
     BINS = 32

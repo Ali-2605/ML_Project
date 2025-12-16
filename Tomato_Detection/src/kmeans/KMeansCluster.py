@@ -134,7 +134,6 @@ class KMeansCluster:
         return {
             "accuracy": accuracy,
             "macro_f1": macro_f1,
-            "loss": 0.0,  
             "fresh": {
                 "precision": precision_fresh,
                 "recall": recall_fresh,
